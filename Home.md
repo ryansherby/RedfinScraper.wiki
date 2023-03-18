@@ -4,7 +4,7 @@
 ### The Config
 > Parameters for the RedfinScraper class can be controlled using an optional `config.json` file.  
 
-> [Sample Config](https://github.com/ryansherby/RedfinScraper/blob/9aa00adc9669d9165420c99114e216b841261d96/config.json)
+> [Sample Config](https://github.com/ryansherby/RedfinScraper/blob/main/config.json)
 
 
 ## Creating an Instance
