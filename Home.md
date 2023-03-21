@@ -8,10 +8,10 @@
 
 
 
-### Recommended Usage
+### Recommendations
 > Requests for large amounts of data (# of zip codes > 2,000) should be split into separate requests  
 
-> Check the package.log file for information if the results are unexpected
+> The `package.log` file can be used to investigate unexpected results
 
 
 ## Getting Started
