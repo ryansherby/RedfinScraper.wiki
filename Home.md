@@ -6,7 +6,7 @@
 
 > Unethical use of this library can result in Redfin taking disciplinary action against your IP address  
 
-> Certain cities/zip codes are not available  
+
 
 ### Recommended Usage
 > Requests for large amounts of data (# of zip codes > 2,000) should be split into separate requests  
