@@ -1,5 +1,19 @@
 # Welcome to the RedfinScraper wiki!
 
+## General Information
+### Warnings
+> Multiprocessing can result in the consumption of all available CPU resources for an extended period of time  
+
+> Unethical use of this library can result in Redfin taking disciplinary action against your IP address  
+
+> Certain cities/zip codes are not available  
+
+### Recommended Usage
+> Requests for large amounts of data (# of zip codes > 2,000) should be split into separate requests  
+
+> Check the package.log file for information if the results are unexpected
+
+
 ## Getting Started
 ### The Config
 > Parameters for the RedfinScraper class can be controlled using an optional `config.json` file  
